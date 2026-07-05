@@ -1,0 +1,21 @@
+services:
+  youtube-recordings:
+    image: qdrant/qdrant:v1.13.2
+    container_name: YoutubeRecordings
+    restart: unless-stopped
+    ports:
+      - "16333:6333"
+      - "16334:6334"
+    volumes:
+      - youtube-recordings-data:/qdrant/storage
+    environment:
+      QDRANT__SERVICE__GRPC_PORT: 6334
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:6333/healthz"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  youtube-recordings-data:
+    name: youtube-recordings-data

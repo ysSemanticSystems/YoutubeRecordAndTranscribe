@@ -1,0 +1,17 @@
+[package]
+name = "yrt-transcribe"
+description = "Local Whisper large-v3-turbo transcription via whisper.cpp CLI (Metal on Apple Silicon)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+yrt-core = { path = "../yrt-core" }
+
+[dev-dependencies]
+tempfile = "3"

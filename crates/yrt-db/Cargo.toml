@@ -1,0 +1,21 @@
+[package]
+name = "yrt-db"
+description = "SQLite persistence for YoutubeRecordAndTranscribe"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+chrono = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sqlx = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+yrt-core = { path = "../yrt-core" }
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { workspace = true }

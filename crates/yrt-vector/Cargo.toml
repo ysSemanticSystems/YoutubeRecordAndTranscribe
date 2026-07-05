@@ -1,0 +1,20 @@
+[package]
+name = "yrt-vector"
+description = "Qdrant vector store client for YoutubeRecordings Docker instance"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+yrt-core = { path = "../yrt-core" }
+yrt-embed = { path = "../yrt-embed" }
+
+[dev-dependencies]
+tokio = { workspace = true }

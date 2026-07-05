@@ -1,0 +1,20 @@
+[package]
+name = "yrt-youtube"
+description = "YouTube channel and audio download via yt-dlp (no CC subtitles)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+chrono = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+dirs = "6"
+yrt-core = { path = "../yrt-core" }
+
+[dev-dependencies]
+tempfile = "3"

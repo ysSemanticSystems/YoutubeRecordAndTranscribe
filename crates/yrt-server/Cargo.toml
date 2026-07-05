@@ -1,0 +1,38 @@
+[package]
+name = "yrt-server"
+description = "HTTP API and WebSocket server for YoutubeRecordAndTranscribe"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "yrt-server"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = { workspace = true }
+axum = { workspace = true }
+chrono = { workspace = true }
+futures = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tower-http = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+uuid = { workspace = true }
+dirs = "6"
+yrt-core = { path = "../yrt-core" }
+yrt-db = { path = "../yrt-db" }
+yrt-embed = { path = "../yrt-embed" }
+yrt-jobs = { path = "../yrt-jobs" }
+yrt-transcribe = { path = "../yrt-transcribe" }
+yrt-vector = { path = "../yrt-vector" }
+yrt-youtube = { path = "../yrt-youtube" }
+
+[dev-dependencies]
+reqwest = { workspace = true }
+tempfile = "3"
+tokio = { workspace = true }
+tower = "0.5"
